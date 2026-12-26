@@ -1,0 +1,44 @@
+{
+  "name": "vesper-design-system",
+  "version": "0.12.5",
+  "description": "React components, tokens and typography for light and dark interfaces.",
+  "license": "MIT",
+  "repository": "github:dmytri-ivanov-stylokit/vesper-design-system",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./compact": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/compact.js",
+      "default": "./dist/compact.js"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./foundations.css": "./dist/foundations.css",
+    "./*.json": "./dist/*.json"
+  },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node scripts/test.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

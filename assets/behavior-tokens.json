@@ -1,0 +1,22 @@
+{
+ "motion": {
+  "duration-fast": ["150ms", "Hover and focus", "Change color and shadow together on buttons, links and tabs."],
+  "duration-control": ["160ms", "Control movement", "Move a switch thumb and update its track in the same interval."],
+  "duration-enter": ["220ms", "Entrance", "Introduce a panel with a short fade and at most 8px of travel."],
+  "duration-exit": ["150ms", "Exit", "Remove the panel promptly. Restore focus without waiting for motion."],
+  "duration-spin": ["1000ms", "Loading loop", "One turn per second. Always include a visible status label."],
+  "ease-standard": ["ease", "State change", "Use for transitions between two visible states."],
+  "ease-enter": ["cubic-bezier(0, 0, 0.2, 1)", "Decelerate", "Start promptly and settle into the final position."],
+  "ease-exit": ["cubic-bezier(0.4, 0, 1, 1)", "Accelerate", "Move away from the starting position without a bounce."],
+  "ease-linear": ["linear", "Constant speed", "Use only for continuous activity, such as a spinner."]
+ },
+ "layer": {
+  "base": ["0", "Base", "Page content and local connector lines."],
+  "raised": ["1", "Raised detail", "Position an avatar indicator or step marker above its own content."],
+  "sticky": ["10", "Sticky controls", "Keep table headers and local toolbars below popups."],
+  "popover": ["30", "Popover", "Select, Dropdown, Datepicker, navigation and flyout menus share one level. Close the previous popup before opening another."],
+  "tooltip": ["35", "Tooltip", "Place hints above the control they describe. Never cover a required action."],
+  "drawer": ["50", "Navigation overlay", "Cover the underlying page while mobile navigation is open."],
+  "toast": ["100", "Toast", "Keep a page confirmation visible without blocking input or taking focus."]
+ }
+}

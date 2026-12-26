@@ -1,0 +1,36 @@
+:root {
+  --vesper-motion-duration-fast: 150ms;
+  --vesper-motion-duration-control: 160ms;
+  --vesper-motion-duration-enter: 220ms;
+  --vesper-motion-duration-exit: 150ms;
+  --vesper-motion-duration-spin: 1000ms;
+  --vesper-motion-ease-standard: ease;
+  --vesper-motion-ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --vesper-motion-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --vesper-motion-ease-linear: linear;
+  --vesper-layer-base: 0;
+  --vesper-layer-raised: 1;
+  --vesper-layer-sticky: 10;
+  --vesper-layer-popover: 30;
+  --vesper-layer-tooltip: 35;
+  --vesper-layer-drawer: 50;
+  --vesper-layer-toast: 100;
+  --vesper-component-focus-stroke: 2px;
+  --vesper-component-focus-ring-width: 4px;
+  --vesper-component-focus-ring-opacity: 16%;
+  --vesper-component-focus-secondary: var(--vesper-color-icon-icon-secondary);
+  --vesper-component-avatar-overlap: -10px;
+  --vesper-component-badge-gap: 5px;
+  --vesper-component-chart-axis-size: 11px;
+  --vesper-component-choice-gap: 9px;
+  --vesper-component-choice-radius: 5px;
+  --vesper-component-compact-line-height: 18px;
+  --vesper-component-compact-text-size: 13px;
+  --vesper-component-legend-radius: 3px;
+  --vesper-component-modal-inset: 18px;
+  --vesper-component-progress-tip-space: 26px;
+  --vesper-component-rating-gap: 5px;
+  --vesper-component-sidebar-brand-inset: 28px;
+  --vesper-component-surface-radius: 12px;
+  --vesper-component-switch-caption-size: 8px;
+}

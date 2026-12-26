@@ -1,0 +1,2079 @@
+{
+  "Button": {
+    "Button": {
+      "count": 600,
+      "options": {
+        "Type": [
+          "Primary",
+          "Inverse",
+          "Secondary",
+          "Tertiary",
+          "Ghost",
+          "Link",
+          "Link color",
+          "Link inverse"
+        ],
+        "Size": [
+          "lg",
+          "md",
+          "sm"
+        ],
+        "State": [
+          "Disabled",
+          "Pressed",
+          "Hover",
+          "Focused",
+          "Default"
+        ],
+        "Info": [
+          "False",
+          "True"
+        ],
+        "Warning": [
+          "False",
+          "True"
+        ],
+        "Critical": [
+          "False",
+          "True"
+        ],
+        "Success": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {
+        "lg": {
+          "widths": [
+            140,
+            108
+          ],
+          "heights": [
+            44,
+            24
+          ]
+        },
+        "md": {
+          "widths": [
+            129,
+            101
+          ],
+          "heights": [
+            40,
+            20
+          ]
+        },
+        "sm": {
+          "widths": [
+            113,
+            93
+          ],
+          "heights": [
+            32,
+            20
+          ]
+        }
+      }
+    },
+    "Icon button": {
+      "count": 700,
+      "options": {
+        "Type": [
+          "Inverse",
+          "Ghost",
+          "Tertiary",
+          "Secondary",
+          "Primary",
+          "Ghost color",
+          "Ghost-secondary"
+        ],
+        "State": [
+          "Disabled",
+          "Focused",
+          "Pressed",
+          "Hover",
+          "Default"
+        ],
+        "Size": [
+          "sm",
+          "md",
+          "lg",
+          "xs"
+        ],
+        "Info": [
+          "False",
+          "True"
+        ],
+        "Warning": [
+          "False",
+          "True"
+        ],
+        "Critical": [
+          "True",
+          "False"
+        ],
+        "Success": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {
+        "sm": {
+          "widths": [
+            32
+          ],
+          "heights": [
+            32
+          ]
+        },
+        "md": {
+          "widths": [
+            40
+          ],
+          "heights": [
+            40
+          ]
+        },
+        "lg": {
+          "widths": [
+            44
+          ],
+          "heights": [
+            44
+          ]
+        },
+        "xs": {
+          "widths": [
+            24
+          ],
+          "heights": [
+            24
+          ]
+        }
+      }
+    }
+  },
+  "Badge": {
+    "Badge": {
+      "count": 54,
+      "options": {
+        "Color": [
+          "Gray",
+          "Brand",
+          "Info",
+          "Warning",
+          "Critical",
+          "Success"
+        ],
+        "Size": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "Strong": [
+          "False",
+          "True"
+        ],
+        "Borderless": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {
+        "sm": {
+          "widths": [
+            78
+          ],
+          "heights": [
+            20
+          ]
+        },
+        "md": {
+          "widths": [
+            94
+          ],
+          "heights": [
+            24
+          ]
+        },
+        "lg": {
+          "widths": [
+            102
+          ],
+          "heights": [
+            28
+          ]
+        }
+      }
+    },
+    "Counter badge": {
+      "count": 18,
+      "options": {
+        "Color": [
+          "Gray",
+          "Brand",
+          "Info",
+          "Warning",
+          "Critical",
+          "Success"
+        ],
+        "Size": [
+          "sm"
+        ],
+        "Strong": [
+          "False",
+          "True"
+        ],
+        "Borderless": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {
+        "sm": {
+          "widths": [
+            20
+          ],
+          "heights": [
+            20
+          ]
+        }
+      }
+    }
+  },
+  "Avatar": {
+    "Avatar": {
+      "count": 96,
+      "options": {
+        "Size": [
+          "xs",
+          "2xs",
+          "md",
+          "sm",
+          "lg",
+          "xl",
+          "2xl",
+          "3xs"
+        ],
+        "Initials": [
+          "False",
+          "True"
+        ],
+        "Placeholder": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Hover",
+          "Default",
+          "Focused",
+          "Disabled"
+        ]
+      },
+      "sizes": {
+        "xs": {
+          "widths": [
+            24
+          ],
+          "heights": [
+            24
+          ]
+        },
+        "2xs": {
+          "widths": [
+            20
+          ],
+          "heights": [
+            20
+          ]
+        },
+        "md": {
+          "widths": [
+            40
+          ],
+          "heights": [
+            40
+          ]
+        },
+        "sm": {
+          "widths": [
+            32
+          ],
+          "heights": [
+            32
+          ]
+        },
+        "lg": {
+          "widths": [
+            48
+          ],
+          "heights": [
+            48
+          ]
+        },
+        "xl": {
+          "widths": [
+            56
+          ],
+          "heights": [
+            56
+          ]
+        },
+        "2xl": {
+          "widths": [
+            64
+          ],
+          "heights": [
+            64
+          ]
+        },
+        "3xs": {
+          "widths": [
+            16
+          ],
+          "heights": [
+            16
+          ]
+        }
+      }
+    },
+    "_Base status": {
+      "count": 35,
+      "options": {
+        "Size": [
+          "2xs",
+          "xs",
+          "sm",
+          "md",
+          "lg",
+          "xl",
+          "2xl"
+        ],
+        "Online": [
+          "True",
+          "False"
+        ],
+        "Away": [
+          "False",
+          "True"
+        ],
+        "Busy": [
+          "False",
+          "True"
+        ],
+        "Offline": [
+          "False",
+          "True"
+        ],
+        "Verified": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {
+        "2xs": {
+          "widths": [
+            6
+          ],
+          "heights": [
+            6
+          ]
+        },
+        "xs": {
+          "widths": [
+            8
+          ],
+          "heights": [
+            8
+          ]
+        },
+        "sm": {
+          "widths": [
+            10
+          ],
+          "heights": [
+            10
+          ]
+        },
+        "md": {
+          "widths": [
+            12
+          ],
+          "heights": [
+            12
+          ]
+        },
+        "lg": {
+          "widths": [
+            14
+          ],
+          "heights": [
+            14
+          ]
+        },
+        "xl": {
+          "widths": [
+            16
+          ],
+          "heights": [
+            16
+          ]
+        },
+        "2xl": {
+          "widths": [
+            20
+          ],
+          "heights": [
+            20
+          ]
+        }
+      }
+    },
+    "Avatar with status": {
+      "count": 42,
+      "options": {
+        "Events": [
+          "False",
+          "True"
+        ],
+        "Size": [
+          "2xl",
+          "xl",
+          "lg",
+          "md",
+          "sm",
+          "xs",
+          "2xs"
+        ],
+        "Image": [
+          "False",
+          "True"
+        ],
+        "Initials": [
+          "False",
+          "True"
+        ],
+        "Placeholder": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {
+        "2xl": {
+          "widths": [
+            64
+          ],
+          "heights": [
+            64
+          ]
+        },
+        "xl": {
+          "widths": [
+            56
+          ],
+          "heights": [
+            56
+          ]
+        },
+        "lg": {
+          "widths": [
+            48
+          ],
+          "heights": [
+            48
+          ]
+        },
+        "md": {
+          "widths": [
+            40
+          ],
+          "heights": [
+            40
+          ]
+        },
+        "sm": {
+          "widths": [
+            32
+          ],
+          "heights": [
+            32
+          ]
+        },
+        "xs": {
+          "widths": [
+            24
+          ],
+          "heights": [
+            24
+          ]
+        },
+        "2xs": {
+          "widths": [
+            20
+          ],
+          "heights": [
+            20
+          ]
+        }
+      }
+    },
+    "Avatar group stacked": {
+      "count": 30,
+      "options": {
+        "Size": [
+          "lg",
+          "md",
+          "sm"
+        ],
+        "Numbers": [
+          "9",
+          "10",
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2",
+          "1"
+        ]
+      },
+      "sizes": {
+        "lg": {
+          "widths": [
+            328,
+            360,
+            296,
+            264,
+            232,
+            200,
+            168,
+            136,
+            104,
+            72
+          ],
+          "heights": [
+            40
+          ]
+        },
+        "md": {
+          "widths": [
+            292,
+            266,
+            240,
+            214,
+            188,
+            162,
+            136,
+            110,
+            84,
+            58
+          ],
+          "heights": [
+            32
+          ]
+        },
+        "sm": {
+          "widths": [
+            224,
+            204,
+            184,
+            164,
+            144,
+            124,
+            104,
+            84,
+            64,
+            44
+          ],
+          "heights": [
+            24
+          ]
+        }
+      }
+    }
+  },
+  "Checkbox": {
+    "Checkbox": {
+      "count": 40,
+      "options": {
+        "Label": [
+          "True",
+          "False"
+        ],
+        "Left": [
+          "False",
+          "True"
+        ],
+        "Right": [
+          "True",
+          "False"
+        ],
+        "Checked": [
+          "True",
+          "False"
+        ],
+        "Help text": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Focused",
+          "Hover",
+          "Default",
+          "Disabled"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Menu": {
+    "_Base menu item": {
+      "count": 5,
+      "options": {
+        "Critical": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Disabled"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base menu heading": {
+      "count": 5,
+      "options": {
+        "Avatar": [
+          "True",
+          "False"
+        ],
+        "Only text": [
+          "False",
+          "True"
+        ],
+        "Section heading": [
+          "False",
+          "True"
+        ],
+        "Supporting text": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base menu section": {
+      "count": 12,
+      "options": {
+        "Number of items": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base menu separator": {
+      "count": 1,
+      "options": {},
+      "sizes": {}
+    },
+    "Menu": {
+      "count": 6,
+      "options": {
+        "Number of sections": [
+          "Default",
+          "Variant2",
+          "Number of sections3",
+          "Number of sections4",
+          "Number of sections5",
+          "Number of sections6"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Dropdown": {
+    "Dropdown": {
+      "count": 6,
+      "options": {
+        "Type": [
+          "Button",
+          "Icon button",
+          "Avatar"
+        ],
+        "Open": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Text input": {
+    "_Base text input": {
+      "count": 112,
+      "options": {
+        "Variants": [
+          "Left select",
+          "Website",
+          "Datepicker",
+          "Right select",
+          "Share link",
+          "Password",
+          "Custom"
+        ],
+        "Critical": [
+          "False",
+          "True"
+        ],
+        "Filled": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Focused",
+          "Disabled"
+        ]
+      },
+      "sizes": {}
+    },
+    "Text input": {
+      "count": 36,
+      "options": {
+        "Variants": [
+          "Custom",
+          "Email",
+          "Password",
+          "Share link",
+          "Yourdomain",
+          "Website",
+          "Date",
+          "Amount",
+          "Price"
+        ],
+        "Filled": [
+          "False",
+          "True"
+        ],
+        "Error message": [
+          "False",
+          "True"
+        ],
+        "Disabled": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Text area": {
+    "_Base text area": {
+      "count": 16,
+      "options": {
+        "Filled": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Focused",
+          "Hover",
+          "Disabled",
+          "Default"
+        ],
+        "Critical": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "Text area": {
+      "count": 4,
+      "options": {
+        "Filled": [
+          "False",
+          "True"
+        ],
+        "Error message": [
+          "False",
+          "True"
+        ],
+        "Disabled": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Select": {
+    "_Base select trigger": {
+      "count": 16,
+      "options": {
+        "State": [
+          "Default",
+          "Hover",
+          "Focused",
+          "Disabled"
+        ],
+        "Full width": [
+          "False",
+          "True"
+        ],
+        "Selected": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base select menu item": {
+      "count": 4,
+      "options": {
+        "State": [
+          "Default",
+          "Hover"
+        ],
+        "Selected": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base select menu": {
+      "count": 9,
+      "options": {
+        "Number of items": [
+          "10",
+          "9",
+          "8",
+          "7",
+          "6",
+          "5",
+          "4",
+          "3",
+          "2"
+        ]
+      },
+      "sizes": {}
+    },
+    "Select": {
+      "count": 9,
+      "options": {
+        "Type": [
+          "Custom",
+          "Language",
+          "Assigned"
+        ],
+        "Open": [
+          "False",
+          "True"
+        ],
+        "Disabled": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Progress bar": {
+    "Progress bar": {
+      "count": 44,
+      "options": {
+        "Tooltip top": [
+          "True",
+          "False"
+        ],
+        "Tooltip bottom": [
+          "False",
+          "True"
+        ],
+        "Label": [
+          "False",
+          "True"
+        ],
+        "Percent": [
+          "0%",
+          "40%",
+          "20%",
+          "60%",
+          "80%",
+          "10%",
+          "50%",
+          "30%",
+          "70%",
+          "90%",
+          "100%"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Tag": {
+    "Tag": {
+      "count": 324,
+      "options": {
+        "Color": [
+          "Gray",
+          "Brand",
+          "Info",
+          "Warning",
+          "Critical",
+          "Success"
+        ],
+        "Size": [
+          "lg",
+          "md",
+          "sm"
+        ],
+        "Selected": [
+          "False",
+          "True"
+        ],
+        "Icon": [
+          "True",
+          "False"
+        ],
+        "Avatar": [
+          "False",
+          "True"
+        ],
+        "Removable": [
+          "True",
+          "False"
+        ],
+        "Borderless": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {
+        "lg": {
+          "widths": [
+            94,
+            92,
+            76,
+            78,
+            60
+          ],
+          "heights": [
+            28
+          ]
+        },
+        "md": {
+          "widths": [
+            86,
+            84,
+            70,
+            72,
+            56
+          ],
+          "heights": [
+            24
+          ]
+        },
+        "sm": {
+          "widths": [
+            80,
+            78,
+            64,
+            68,
+            66,
+            52
+          ],
+          "heights": [
+            20
+          ]
+        }
+      }
+    },
+    "_Base tag remove button": {
+      "count": 84,
+      "options": {
+        "Color": [
+          "Gray",
+          "Brand",
+          "Info",
+          "Warning",
+          "Critical",
+          "Success",
+          "On color"
+        ],
+        "Size": [
+          "lg",
+          "md",
+          "sm"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Disabled",
+          "Pressed"
+        ]
+      },
+      "sizes": {
+        "lg": {
+          "widths": [
+            28
+          ],
+          "heights": [
+            28
+          ]
+        },
+        "md": {
+          "widths": [
+            24
+          ],
+          "heights": [
+            24
+          ]
+        },
+        "sm": {
+          "widths": [
+            20
+          ],
+          "heights": [
+            20
+          ]
+        }
+      }
+    }
+  },
+  "Tooltip": {
+    "_Base tooltip tail anchor": {
+      "count": 2,
+      "options": {
+        "Orientation": [
+          "Horizontal",
+          "Vertical"
+        ]
+      },
+      "sizes": {}
+    },
+    "Tooltip": {
+      "count": 16,
+      "options": {
+        "Position": [
+          "Bottom left",
+          "Bottom center",
+          "Bottom right",
+          "Top left",
+          "Top center",
+          "Top right",
+          "Left center",
+          "Right center"
+        ],
+        "Body text": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base tooltip trigger": {
+      "count": 3,
+      "options": {
+        "State": [
+          "Default",
+          "Hover",
+          "Disabled"
+        ]
+      },
+      "sizes": {}
+    },
+    "Tooltip with trigger": {
+      "count": 32,
+      "options": {
+        "Positions": [
+          "Top center",
+          "Top right",
+          "Top left",
+          "Bottom center",
+          "Bottom right",
+          "Bottom left",
+          "Left",
+          "Right"
+        ],
+        "Open": [
+          "True",
+          "False"
+        ],
+        "Rich text": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Tabs": {
+    "_Base tab button": {
+      "count": 20,
+      "options": {
+        "Type": [
+          "Ghost",
+          "Underline gray",
+          "Underline brand",
+          "Secondary button"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Focused"
+        ],
+        "Active": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "Tab": {
+      "count": 8,
+      "options": {
+        "Type": [
+          "Borderless",
+          "Underline gray",
+          "Underline brand",
+          "Secondary button"
+        ],
+        "Full width": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Alert": {
+    "Alert": {
+      "count": 24,
+      "options": {
+        "Color": [
+          "Gray",
+          "Brand",
+          "Info",
+          "Warning",
+          "Success",
+          "Critical"
+        ],
+        "Type": [
+          "Expanded"
+        ],
+        "Borderless": [
+          "False",
+          "True"
+        ],
+        "With description": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base alert close button": {
+      "count": 28,
+      "options": {
+        "Color": [
+          "Gray",
+          "On color",
+          "Brand",
+          "Info",
+          "Warning",
+          "Critical",
+          "Success"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Disabled"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Accordion": {
+    "Accordion": {
+      "count": 6,
+      "options": {
+        "Underline": [
+          "False",
+          "True"
+        ],
+        "Borderless": [
+          "False",
+          "True"
+        ],
+        "Open": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Breadcrumb": {
+    "_Base breadcrumb item": {
+      "count": 12,
+      "options": {
+        "Link": [
+          "True",
+          "False"
+        ],
+        "Current page": [
+          "False",
+          "True"
+        ],
+        "Separator": [
+          "False",
+          "True"
+        ],
+        "Icon": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Focused"
+        ]
+      },
+      "sizes": {}
+    },
+    "Breadcrumb": {
+      "count": 3,
+      "options": {
+        "Padding": [
+          "False",
+          "True"
+        ],
+        "Borderless": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Datepicker": {
+    "_Base date picker cell": {
+      "count": 42,
+      "options": {
+        "Type": [
+          "Active",
+          "Inactive",
+          "Today"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Disabled"
+        ],
+        "Position": [
+          "Left",
+          "Right",
+          "Middle",
+          "None"
+        ],
+        "Dot": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base date picker heading": {
+      "count": 2,
+      "options": {
+        "State": [
+          "Default",
+          "Disabled"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base date picker day of week": {
+      "count": 3,
+      "options": {
+        "State": [
+          "Default",
+          "Hover",
+          "Disabled"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base date picker cell button": {
+      "count": 6,
+      "options": {
+        "State": [
+          "Active",
+          "Default",
+          "Hover"
+        ],
+        "Current": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "Date picker menu": {
+      "count": 4,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ],
+        "Range": [
+          "True",
+          "False"
+        ],
+        "Single": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "Date picker trigger": {
+      "count": 8,
+      "options": {
+        "Button": [
+          "True",
+          "False"
+        ],
+        "Text input": [
+          "False",
+          "True"
+        ],
+        "Open": [
+          "False",
+          "True"
+        ],
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Divider": {
+    "Divider": {
+      "count": 10,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ],
+        "Type": [
+          "With label",
+          "With icon",
+          "With title",
+          "With label left",
+          "With title left"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Pagination": {
+    "_Base pagination number link": {
+      "count": 8,
+      "options": {
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed",
+          "Disabled"
+        ],
+        "Current": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base pagination step link": {
+      "count": 8,
+      "options": {
+        "State": [
+          "Pressed",
+          "Disabled",
+          "Default",
+          "Hover"
+        ],
+        "Only icon": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {}
+    },
+    "Pagination": {
+      "count": 2,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Step": {
+    "_Base circle step": {
+      "count": 18,
+      "options": {
+        "Size": [
+          "lg",
+          "md",
+          "sm"
+        ],
+        "State": [
+          "Default",
+          "Hover"
+        ],
+        "Active": [
+          "False",
+          "True"
+        ],
+        "Complete": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {
+        "lg": {
+          "widths": [
+            40
+          ],
+          "heights": [
+            40
+          ]
+        },
+        "md": {
+          "widths": [
+            32
+          ],
+          "heights": [
+            32
+          ]
+        },
+        "sm": {
+          "widths": [
+            24
+          ],
+          "heights": [
+            24
+          ]
+        }
+      }
+    },
+    "_Base connector": {
+      "count": 4,
+      "options": {
+        "Color": [
+          "Primary",
+          "Gray"
+        ],
+        "Orientation": [
+          "Horizontal",
+          "Vertical"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base step item": {
+      "count": 36,
+      "options": {
+        "Size": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "Active": [
+          "False",
+          "True"
+        ],
+        "Complete": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Hover"
+        ],
+        "Orientation": [
+          "Vertical",
+          "Horizontal"
+        ]
+      },
+      "sizes": {
+        "sm": {
+          "widths": [
+            264
+          ],
+          "heights": [
+            66,
+            74
+          ]
+        },
+        "md": {
+          "widths": [
+            264
+          ],
+          "heights": [
+            84,
+            80
+          ]
+        },
+        "lg": {
+          "widths": [
+            264
+          ],
+          "heights": [
+            96,
+            84
+          ]
+        }
+      }
+    },
+    "Step": {
+      "count": 12,
+      "options": {
+        "Size": [
+          "sm",
+          "md",
+          "lg"
+        ],
+        "Orientation": [
+          "Vertical",
+          "Horizontal"
+        ],
+        "Text": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {
+        "sm": {
+          "widths": [
+            1120,
+            344,
+            24
+          ],
+          "heights": [
+            66,
+            24,
+            370
+          ]
+        },
+        "md": {
+          "widths": [
+            344,
+            32,
+            1120
+          ],
+          "heights": [
+            400,
+            84,
+            32
+          ]
+        },
+        "lg": {
+          "widths": [
+            344,
+            40,
+            1120
+          ],
+          "heights": [
+            420,
+            96,
+            40
+          ]
+        }
+      }
+    }
+  },
+  "Flyout menu": {
+    "_Base flyout menu item": {
+      "count": 12,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ],
+        "Type": [
+          "With icon"
+        ],
+        "State": [
+          "Default",
+          "Pressed",
+          "Hover"
+        ],
+        "Description": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {}
+    },
+    "Flyout menu": {
+      "count": 6,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ],
+        "Column 1": [
+          "False",
+          "True"
+        ],
+        "Column 2": [
+          "False",
+          "True"
+        ],
+        "Column 3": [
+          "True",
+          "False"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Navigation": {
+    "_Base navigation link": {
+      "count": 36,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Tablet",
+          "Mobile"
+        ],
+        "Type": [
+          "Dropdown",
+          "Link"
+        ],
+        "Current": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Pressed",
+          "Hover"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base menu button": {
+      "count": 9,
+      "options": {
+        "Size": [
+          "md",
+          "lg",
+          "sm"
+        ],
+        "State": [
+          "Default",
+          "Hover",
+          "Pressed"
+        ]
+      },
+      "sizes": {
+        "md": {
+          "widths": [
+            40
+          ],
+          "heights": [
+            40
+          ]
+        },
+        "lg": {
+          "widths": [
+            48
+          ],
+          "heights": [
+            48
+          ]
+        },
+        "sm": {
+          "widths": [
+            32
+          ],
+          "heights": [
+            32
+          ]
+        }
+      }
+    },
+    "Navigation": {
+      "count": 5,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile",
+          "Tablet"
+        ],
+        "Menu open": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Sidebar navigation": {
+    "Sidebar navigation": {
+      "count": 3,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ],
+        "Mobile menu": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base sidebar navigation link": {
+      "count": 18,
+      "options": {
+        "Active": [
+          "False",
+          "True"
+        ],
+        "Padding": [
+          "False",
+          "True"
+        ],
+        "Color": [
+          "True",
+          "False"
+        ],
+        "State": [
+          "Default",
+          "Focus",
+          "Hover"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base sidebar backdrop": {
+      "count": 1,
+      "options": {},
+      "sizes": {}
+    },
+    "_Base sidebar navigation close button": {
+      "count": 3,
+      "options": {
+        "State": [
+          "Focus",
+          "Hover",
+          "Default"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "File uploader": {
+    "File uploader": {
+      "count": 10,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ],
+        "State": [
+          "Default",
+          "Disabled",
+          "Hover",
+          "Active",
+          "Error"
+        ]
+      },
+      "sizes": {}
+    },
+    "File progress card": {
+      "count": 6,
+      "options": {
+        "Complete": [
+          "False",
+          "True"
+        ],
+        "Failed": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Default",
+          "Hover"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Table": {
+    "_Base table header": {
+      "count": 2,
+      "options": {
+        "State": [
+          "Default",
+          "Hover"
+        ]
+      },
+      "sizes": {}
+    },
+    "_Base table cell": {
+      "count": 24,
+      "options": {
+        "Type": [
+          "Heading",
+          "Badge",
+          "With description",
+          "Text",
+          "left icon",
+          "Checkbox"
+        ],
+        "State": [
+          "Default",
+          "Hover"
+        ],
+        "Striped": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "Table": {
+      "count": 2,
+      "options": {
+        "Striped": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Modal": {
+    "Modal": {
+      "count": 12,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ],
+        "Deactivate account": [
+          "True",
+          "False"
+        ],
+        "Success": [
+          "False",
+          "True"
+        ],
+        "Warning": [
+          "False",
+          "True"
+        ],
+        "Type": [
+          "Simple",
+          "Left-align"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Banner": {
+    "Banner": {
+      "count": 4,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ],
+        "Full width": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Rating": {
+    "Rating icons": {
+      "count": 5,
+      "options": {
+        "Type": [
+          "Star"
+        ],
+        "Fill": [
+          "100%",
+          "50%",
+          "75%",
+          "25%",
+          "0%"
+        ]
+      },
+      "sizes": {}
+    },
+    "Rating group": {
+      "count": 10,
+      "options": {
+        "Rating": [
+          "5",
+          "4.5",
+          "4",
+          "3.5",
+          "3",
+          "2.5",
+          "2",
+          "1.5",
+          "1",
+          "0"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Radio": {
+    "Radio": {
+      "count": 40,
+      "options": {
+        "Label": [
+          "True",
+          "False"
+        ],
+        "Left": [
+          "False",
+          "True"
+        ],
+        "Right": [
+          "True",
+          "False"
+        ],
+        "Checked": [
+          "True",
+          "False"
+        ],
+        "Help text": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Focused",
+          "Disabled",
+          "Hover",
+          "Default"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Toggle": {
+    "Toggle": {
+      "count": 120,
+      "options": {
+        "Type": [
+          "Simple",
+          "With icon",
+          "With text"
+        ],
+        "Label": [
+          "False",
+          "True"
+        ],
+        "Left": [
+          "False",
+          "True"
+        ],
+        "Right": [
+          "False",
+          "True"
+        ],
+        "On & Off": [
+          "True",
+          "False"
+        ],
+        "Help text": [
+          "False",
+          "True"
+        ],
+        "State": [
+          "Focused",
+          "Hover",
+          "Default",
+          "Disabled"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Inline text": {
+    "Inline text": {
+      "count": 4,
+      "options": {
+        "Error message": [
+          "False",
+          "True"
+        ],
+        "Disabled": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    },
+    "Inline label": {
+      "count": 2,
+      "options": {
+        "Disabled": [
+          "False",
+          "True"
+        ]
+      },
+      "sizes": {}
+    }
+  },
+  "Toast": {
+    "Toast": {
+      "count": 4,
+      "options": {
+        "Breakpoint": [
+          "Desktop",
+          "Mobile"
+        ],
+        "Type": [
+          "Left action",
+          "Simple"
+        ]
+      },
+      "sizes": {}
+    }
+  }
+}

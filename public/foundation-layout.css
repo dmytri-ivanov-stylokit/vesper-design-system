@@ -1,0 +1,21 @@
+/* Responsive layout generated from the Figma Grid system and breakpoints. */
+.lu-layout-container{width:100%;max-width:calc(var(--vesper-breakpoint-desktop) * 1px);margin-inline:auto;padding-inline:calc(var(--vesper-spacing-4xl) * 1px);box-sizing:border-box}
+.lu-layout-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(var(--vesper-spacing-4xl) * 1px)}
+@media(min-width:768px){.lu-layout-container{padding-inline:calc(var(--vesper-spacing-6xl) * 1px)}.lu-layout-grid{grid-template-columns:repeat(8,minmax(0,1fr));gap:calc(var(--vesper-spacing-6xl) * 1px)}}
+@media(min-width:1200px){.lu-layout-grid{grid-template-columns:repeat(12,minmax(0,1fr))}}
+
+/* Vesper layout composition defaults. */
+:root{--vesper-layout-space-icon-text:calc(var(--vesper-spacing-lg) * 1px);--vesper-layout-space-action-gap:calc(var(--vesper-spacing-lg) * 1px);--vesper-layout-space-card-title:calc(var(--vesper-spacing-sm) * 1px);--vesper-layout-space-heading-description:calc(var(--vesper-spacing-lg) * 1px);--vesper-layout-space-metric-gap:calc(var(--vesper-spacing-lg) * 1px);--vesper-layout-space-field-label:calc(var(--vesper-spacing-lg) * 1px);--vesper-layout-space-field-gap:calc(var(--vesper-spacing-4xl) * 1px);--vesper-layout-space-card-gap:calc(var(--vesper-spacing-4xl) * 1px);--vesper-layout-space-group-gap:calc(var(--vesper-spacing-6xl) * 1px);--vesper-layout-space-card-padding:calc(var(--vesper-spacing-4xl) * 1px);--vesper-layout-space-compact-padding:calc(var(--vesper-spacing-4xl) * 1px);--vesper-layout-space-card-grid:calc(var(--vesper-spacing-lg) * 1px);--vesper-layout-space-column-gap:calc(var(--vesper-spacing-4xl) * 1px);--vesper-layout-space-section-gap:calc(var(--vesper-spacing-7xl) * 1px);--vesper-layout-space-page-margin:calc(var(--vesper-spacing-4xl) * 1px);}
+@media(min-width:768px){:root{--vesper-layout-space-card-padding:calc(var(--vesper-spacing-6xl) * 1px);--vesper-layout-space-card-grid:calc(var(--vesper-spacing-4xl) * 1px);--vesper-layout-space-column-gap:calc(var(--vesper-spacing-6xl) * 1px);--vesper-layout-space-section-gap:calc(var(--vesper-spacing-11xl) * 1px);--vesper-layout-space-page-margin:calc(var(--vesper-spacing-6xl) * 1px);}}
+.lu-layout-sections,.lu-layout-group,.lu-layout-field-group,.lu-layout-heading,.lu-layout-card-heading,.lu-layout-metric,.lu-layout-card{display:flex;flex-direction:column;min-width:0}
+.lu-layout-sections{gap:var(--vesper-layout-space-section-gap)}
+.lu-layout-group{gap:var(--vesper-layout-space-group-gap)}
+.lu-layout-heading{gap:var(--vesper-layout-space-heading-description)}
+.lu-layout-card-heading{gap:var(--vesper-layout-space-card-title)}
+.lu-layout-metric{gap:var(--vesper-layout-space-metric-gap)}
+.lu-layout-field-group{gap:var(--vesper-layout-space-field-gap)}
+.lu-layout-actions{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:var(--vesper-layout-space-action-gap)}
+.lu-layout-card{gap:var(--vesper-layout-space-card-gap);padding:var(--vesper-layout-space-card-padding);border:1px solid var(--vesper-color-border-border-secondary);border-radius:calc(var(--vesper-radius-lg) * 1px);background:var(--vesper-color-background-bg-surface-surface)}
+.lu-layout-card[data-density=compact]{padding:var(--vesper-layout-space-compact-padding)}
+.lu-layout-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:var(--vesper-layout-space-card-grid);min-width:0}
+.lu-layout-heading>*,.lu-layout-card-heading>*,.lu-layout-metric>*{margin:0}

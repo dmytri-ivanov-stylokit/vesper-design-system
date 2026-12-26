@@ -1,0 +1,686 @@
+{
+  "title": "Layout patterns",
+  "status": "Proposed Vesper product layout defaults",
+  "description": "Use semantic layout roles for composition. Existing component internals, source grid and named text styles retain their own definitions.",
+  "breakpoint": 768,
+  "rules": [
+    {
+      "id": "icon-text",
+      "label": "Icon and label",
+      "desktop": 8,
+      "mobile": 8,
+      "desktopToken": "Spacing/lg",
+      "mobileToken": "Spacing/lg",
+      "usage": "Inside a labeled control or inline information. Preserve the built-in component gap."
+    },
+    {
+      "id": "action-gap",
+      "label": "Related actions",
+      "desktop": 8,
+      "mobile": 8,
+      "desktopToken": "Spacing/lg",
+      "mobileToken": "Spacing/lg",
+      "usage": "Between buttons that act on the same task. Keep secondary before primary in a trailing action group."
+    },
+    {
+      "id": "card-title",
+      "label": "Card title and description",
+      "desktop": 4,
+      "mobile": 4,
+      "desktopToken": "Spacing/sm",
+      "mobileToken": "Spacing/sm",
+      "usage": "Keep a short description visually attached to its heading."
+    },
+    {
+      "id": "heading-description",
+      "label": "Page title and description",
+      "desktop": 8,
+      "mobile": 8,
+      "desktopToken": "Spacing/lg",
+      "mobileToken": "Spacing/lg",
+      "usage": "Group the page or section heading with its supporting text."
+    },
+    {
+      "id": "metric-gap",
+      "label": "Metric label and value",
+      "desktop": 8,
+      "mobile": 8,
+      "desktopToken": "Spacing/lg",
+      "mobileToken": "Spacing/lg",
+      "usage": "Keep the metric label and primary numeric value as one group. Separate the group from supporting trends, charts or actions using the card content gap."
+    },
+    {
+      "id": "field-label",
+      "label": "Field label and help",
+      "desktop": 8,
+      "mobile": 8,
+      "desktopToken": "Spacing/lg",
+      "mobileToken": "Spacing/lg",
+      "usage": "The existing field component uses this distance between label, field and help text."
+    },
+    {
+      "id": "field-gap",
+      "label": "Form fields",
+      "desktop": 16,
+      "mobile": 16,
+      "desktopToken": "Spacing/4xl",
+      "mobileToken": "Spacing/4xl",
+      "usage": "Between distinct fields within the same form group."
+    },
+    {
+      "id": "card-gap",
+      "label": "Card content groups",
+      "desktop": 16,
+      "mobile": 16,
+      "desktopToken": "Spacing/4xl",
+      "mobileToken": "Spacing/4xl",
+      "usage": "Between related blocks inside a card, such as heading, field group and metadata."
+    },
+    {
+      "id": "group-gap",
+      "label": "Heading to content / form actions",
+      "desktop": 24,
+      "mobile": 24,
+      "desktopToken": "Spacing/6xl",
+      "mobileToken": "Spacing/6xl",
+      "usage": "Separate a heading group from its content, or a form from its actions."
+    },
+    {
+      "id": "card-padding",
+      "label": "Standard card padding",
+      "desktop": 24,
+      "mobile": 16,
+      "desktopToken": "Spacing/6xl",
+      "mobileToken": "Spacing/4xl",
+      "usage": "24px on all four sides of a standard card at desktop and tablet, 16px on mobile. Measure from the inside edge of the border to the content."
+    },
+    {
+      "id": "compact-padding",
+      "label": "Compact card padding",
+      "desktop": 16,
+      "mobile": 16,
+      "desktopToken": "Spacing/4xl",
+      "mobileToken": "Spacing/4xl",
+      "usage": "16px on all four sides for dense lists, compact metrics and small cards, in both desktop and mobile layouts."
+    },
+    {
+      "id": "card-grid",
+      "label": "Between cards",
+      "desktop": 16,
+      "mobile": 8,
+      "desktopToken": "Spacing/4xl",
+      "mobileToken": "Spacing/lg",
+      "usage": "Use 16px with a 24px inset and 8px with a 16px inset for cards in one group. Override --vesper-layout-space-card-grid on a group to customize its gap independently."
+    },
+    {
+      "id": "column-gap",
+      "label": "Between columns",
+      "desktop": 24,
+      "mobile": 16,
+      "desktopToken": "Spacing/6xl",
+      "mobileToken": "Spacing/4xl",
+      "usage": "Separate independent form columns and workspace regions."
+    },
+    {
+      "id": "section-gap",
+      "label": "Between page sections",
+      "desktop": 48,
+      "mobile": 32,
+      "desktopToken": "Spacing/11xl",
+      "mobileToken": "Spacing/7xl",
+      "usage": "Separate independent groups of content; preserve this larger visual break."
+    },
+    {
+      "id": "page-margin",
+      "label": "Page horizontal margin",
+      "desktop": 24,
+      "mobile": 16,
+      "desktopToken": "Spacing/6xl",
+      "mobileToken": "Spacing/4xl",
+      "usage": "Use the responsive layout container and its existing gutters and max width."
+    }
+  ],
+  "principles": [
+    "Use gap for sibling spacing, padding for a container inset, and margin for separation from the surrounding layout. Prefer a parent gap over individual sibling margins.",
+    "Choose spacing by relationship: related content is closer, independent sections are farther apart.",
+    "Keep content aligned to the responsive grid. Wrap action rows or stack cards as available width shrinks.",
+    "Use existing React components and named typography styles. Use semantic colors and the active theme.",
+    "These are proposed composition defaults for Vesper. Individual components already define their internal padding, gap, sizes and interaction states."
+  ],
+  "examples": [
+    {
+      "title": "Page heading",
+      "roles": [
+        "heading-description",
+        "group-gap"
+      ],
+      "composition": "Heading + supporting description; then page content.",
+      "measuredRoles": [
+        "heading-description",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Related actions",
+      "roles": [
+        "action-gap",
+        "icon-text"
+      ],
+      "composition": "Secondary then primary action, with a consistent gap.",
+      "measuredRoles": [
+        "action-gap"
+      ]
+    },
+    {
+      "title": "Inline text",
+      "roles": [
+        "icon-text"
+      ],
+      "composition": "InlineText uses a 16px icon, 8px gap, and first-line alignment.",
+      "measuredRoles": [
+        "icon-text"
+      ]
+    },
+    {
+      "title": "Wrapped helper message",
+      "roles": [
+        "icon-text"
+      ],
+      "composition": "Align wrapped lines to the text column; keep the icon at the first line.",
+      "measuredRoles": []
+    },
+    {
+      "title": "Heading and page actions",
+      "roles": [
+        "heading-description",
+        "group-gap",
+        "action-gap"
+      ],
+      "composition": "Heading group, related actions, then content.",
+      "measuredRoles": [
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Tags and participants",
+      "roles": [
+        "card-padding",
+        "card-gap",
+        "action-gap",
+        "icon-text"
+      ],
+      "composition": "Keep connected tags together, then separate participant metadata.",
+      "measuredRoles": [
+        "card-padding",
+        "card-gap"
+      ]
+    },
+    {
+      "title": "Tooltip and action controls",
+      "roles": [
+        "action-gap",
+        "group-gap"
+      ],
+      "composition": "Pair contextual help with its action and use existing Tooltip anatomy.",
+      "measuredRoles": [
+        "action-gap"
+      ]
+    },
+    {
+      "title": "Standard product card",
+      "roles": [
+        "card-padding",
+        "card-title",
+        "card-gap"
+      ],
+      "composition": "Card inset, heading group, metadata and action.",
+      "measuredRoles": [
+        "card-padding",
+        "card-title",
+        "card-gap"
+      ]
+    },
+    {
+      "title": "Metric card",
+      "roles": [
+        "compact-padding",
+        "metric-gap",
+        "card-gap"
+      ],
+      "composition": "Keep the metric label and number 8px apart, then separate the supporting trend by the card content gap. Use compact card padding.",
+      "measuredRoles": [
+        "compact-padding",
+        "metric-gap",
+        "card-gap"
+      ]
+    },
+    {
+      "title": "Card grid",
+      "roles": [
+        "card-grid",
+        "compact-padding",
+        "metric-gap"
+      ],
+      "composition": "Use 16px between cards with a 24px page inset and 8px with a 16px inset. Keep section spacing independent.",
+      "measuredRoles": [
+        "card-grid",
+        "compact-padding"
+      ]
+    },
+    {
+      "title": "Card header, metadata and action",
+      "roles": [
+        "card-padding",
+        "card-title",
+        "card-gap",
+        "icon-text"
+      ],
+      "composition": "Header, status, metadata and action group.",
+      "measuredRoles": [
+        "card-padding",
+        "card-gap"
+      ]
+    },
+    {
+      "title": "Card with media or preview",
+      "roles": [
+        "card-padding",
+        "card-gap",
+        "card-title",
+        "action-gap"
+      ],
+      "composition": "Preview, title/description and actions.",
+      "measuredRoles": [
+        "card-padding",
+        "card-gap"
+      ]
+    },
+    {
+      "title": "Edit project",
+      "roles": [
+        "heading-description",
+        "field-label",
+        "field-gap",
+        "group-gap",
+        "action-gap",
+        "card-padding"
+      ],
+      "composition": "Form heading, fields and final actions.",
+      "measuredRoles": [
+        "card-padding",
+        "field-label",
+        "field-gap",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Two-column form",
+      "roles": [
+        "field-label",
+        "field-gap",
+        "column-gap",
+        "group-gap",
+        "action-gap",
+        "card-padding"
+      ],
+      "composition": "Responsive field columns, supporting fields, final actions.",
+      "measuredRoles": [
+        "card-padding",
+        "column-gap",
+        "field-gap"
+      ]
+    },
+    {
+      "title": "Settings and preferences",
+      "roles": [
+        "card-padding",
+        "card-title",
+        "field-gap",
+        "group-gap"
+      ],
+      "composition": "Separate setting rows; label and description stay close to the control.",
+      "measuredRoles": [
+        "card-padding",
+        "field-gap"
+      ]
+    },
+    {
+      "title": "Selection groups",
+      "roles": [
+        "card-padding",
+        "field-gap",
+        "group-gap"
+      ],
+      "composition": "Group related radio and checkbox choices in a card; group spacing separates independent questions.",
+      "measuredRoles": [
+        "card-padding",
+        "field-gap"
+      ]
+    },
+    {
+      "title": "Date and description fields",
+      "roles": [
+        "card-padding",
+        "field-gap",
+        "group-gap"
+      ],
+      "composition": "Compose datepicker and multiline input in a form card.",
+      "measuredRoles": [
+        "card-padding",
+        "field-gap"
+      ]
+    },
+    {
+      "title": "Section divider and settings",
+      "roles": [
+        "card-padding",
+        "group-gap",
+        "field-gap"
+      ],
+      "composition": "Use Divider to identify independent settings groups inside a product card.",
+      "measuredRoles": [
+        "card-padding",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Expandable content groups",
+      "roles": [
+        "card-padding",
+        "group-gap"
+      ],
+      "composition": "Group accordion content within a standard card, with a heading separate from its panels.",
+      "measuredRoles": [
+        "card-padding",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Form step and content",
+      "roles": [
+        "card-padding",
+        "group-gap",
+        "field-gap"
+      ],
+      "composition": "Separate Step navigation from the current form and its actions.",
+      "measuredRoles": [
+        "card-padding",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Search and filter toolbar",
+      "roles": [
+        "action-gap",
+        "group-gap"
+      ],
+      "composition": "Search, filter, create action, then results.",
+      "measuredRoles": [
+        "action-gap",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "List of cards",
+      "roles": [
+        "field-gap",
+        "compact-padding",
+        "card-title",
+        "icon-text"
+      ],
+      "composition": "Stack compact rows and align leading metadata.",
+      "measuredRoles": [
+        "compact-padding",
+        "field-gap"
+      ]
+    },
+    {
+      "title": "Table header and content",
+      "roles": [
+        "heading-description",
+        "group-gap"
+      ],
+      "composition": "Heading and description followed by the existing Table.",
+      "measuredRoles": [
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Pagination and list",
+      "roles": [
+        "group-gap",
+        "compact-padding"
+      ],
+      "composition": "Keep pagination below the list or table as a related navigation group.",
+      "measuredRoles": [
+        "group-gap",
+        "compact-padding"
+      ]
+    },
+    {
+      "title": "Menu and dropdown actions",
+      "roles": [
+        "action-gap",
+        "group-gap"
+      ],
+      "composition": "Group a contextual menu and primary action in the toolbar; the menu defines its own internal spacing.",
+      "measuredRoles": [
+        "action-gap",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Upload and file progress",
+      "roles": [
+        "card-padding",
+        "card-gap",
+        "field-gap"
+      ],
+      "composition": "Place upload, file progress, and status together, with separately spaced files.",
+      "measuredRoles": [
+        "card-padding",
+        "card-gap"
+      ]
+    },
+    {
+      "title": "Tabs and content panel",
+      "roles": [
+        "card-padding",
+        "group-gap"
+      ],
+      "composition": "Place navigation tabs immediately before the current panel, which has its own padding.",
+      "measuredRoles": [
+        "card-padding",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Breadcrumb and page heading",
+      "roles": [
+        "group-gap",
+        "heading-description"
+      ],
+      "composition": "Keep breadcrumb separate from the page heading and content group.",
+      "measuredRoles": [
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Flyout menu and featured content",
+      "roles": [
+        "group-gap",
+        "card-padding"
+      ],
+      "composition": "Use the FlyoutMenu component alongside a related content card.",
+      "measuredRoles": [
+        "group-gap",
+        "card-padding"
+      ]
+    },
+    {
+      "title": "Responsive site navigation",
+      "roles": [
+        "group-gap",
+        "page-margin"
+      ],
+      "composition": "Use Navigation and the responsive container before the page content.",
+      "measuredRoles": [
+        "group-gap",
+        "page-margin"
+      ]
+    },
+    {
+      "title": "Sidebar and main workspace",
+      "roles": [
+        "column-gap",
+        "card-padding"
+      ],
+      "composition": "Keep sidebar navigation distinct from the main content card.",
+      "measuredRoles": [
+        "column-gap",
+        "card-padding"
+      ]
+    },
+    {
+      "title": "Empty state",
+      "roles": [
+        "heading-description",
+        "group-gap",
+        "card-padding"
+      ],
+      "composition": "Icon, title/description and primary action.",
+      "measuredRoles": [
+        "card-padding",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Inline feedback with actions",
+      "roles": [
+        "card-gap",
+        "action-gap",
+        "icon-text"
+      ],
+      "composition": "Alert, InlineText and related actions.",
+      "measuredRoles": [
+        "card-gap"
+      ]
+    },
+    {
+      "title": "Dialog content composition",
+      "roles": [
+        "card-padding",
+        "heading-description",
+        "group-gap",
+        "action-gap"
+      ],
+      "composition": "Dialog heading, content and action group.",
+      "measuredRoles": [
+        "card-padding",
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Banner and toast feedback",
+      "roles": [
+        "group-gap",
+        "card-gap"
+      ],
+      "composition": "Separate persistent banner from content; Toast communicates transient feedback.",
+      "measuredRoles": [
+        "group-gap",
+        "card-gap"
+      ]
+    },
+    {
+      "title": "Confirmation modal",
+      "roles": [
+        "group-gap"
+      ],
+      "composition": "Use the source Modal component for confirmation rather than recreating dialog internals.",
+      "measuredRoles": [
+        "group-gap"
+      ]
+    },
+    {
+      "title": "Rating and review card",
+      "roles": [
+        "card-padding",
+        "card-gap"
+      ],
+      "composition": "Place the rating control within the review card and keep the comment with related actions.",
+      "measuredRoles": [
+        "card-padding",
+        "card-gap"
+      ]
+    },
+    {
+      "title": "Dashboard composition",
+      "roles": [
+        "page-margin",
+        "section-gap",
+        "group-gap",
+        "heading-description",
+        "card-grid",
+        "compact-padding",
+        "metric-gap"
+      ],
+      "composition": "Responsive container with separate metrics and recent activity sections.",
+      "measuredRoles": [
+        "compact-padding",
+        "page-margin",
+        "group-gap",
+        "section-gap"
+      ]
+    },
+    {
+      "title": "Account settings page",
+      "roles": [
+        "page-margin",
+        "section-gap",
+        "group-gap",
+        "heading-description",
+        "card-padding"
+      ],
+      "composition": "Separate profile and privacy settings into page sections.",
+      "measuredRoles": [
+        "card-padding",
+        "section-gap"
+      ]
+    }
+  ],
+  "componentCoverage": {
+    "Button": "Related actions",
+    "Badge": "Card header, metadata and action",
+    "Avatar": "Tags and participants",
+    "Checkbox": "Selection groups",
+    "Radio": "Selection groups",
+    "Toggle": "Settings and preferences",
+    "Menu": "Menu and dropdown actions",
+    "Dropdown": "Menu and dropdown actions",
+    "Text input": "Edit project",
+    "Text area": "Date and description fields",
+    "Select": "Edit project",
+    "Progress bar": "Upload and file progress",
+    "Tag": "Tags and participants",
+    "Tooltip": "Tooltip and action controls",
+    "Tabs": "Tabs and content panel",
+    "Alert": "Inline feedback with actions",
+    "Accordion": "Expandable content groups",
+    "Breadcrumb": "Breadcrumb and page heading",
+    "Datepicker": "Date and description fields",
+    "Divider": "Section divider and settings",
+    "Pagination": "Pagination and list",
+    "Step": "Form step and content",
+    "Flyout menu": "Flyout menu and featured content",
+    "Navigation": "Responsive site navigation",
+    "Sidebar navigation": "Sidebar and main workspace",
+    "File uploader": "Upload and file progress",
+    "Table": "Table header and content",
+    "Modal": "Confirmation modal",
+    "Banner": "Banner and toast feedback",
+    "Rating": "Rating and review card",
+    "Inline text": "Inline text",
+    "Toast": "Banner and toast feedback"
+  }
+}
