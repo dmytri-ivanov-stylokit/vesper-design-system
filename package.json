@@ -1,9 +1,12 @@
 {
   "name": "vesper-design-system",
-  "version": "0.12.5",
+  "version": "0.12.6",
   "description": "React components, tokens and typography for light and dark interfaces.",
   "license": "MIT",
-  "repository": "github:dmytri-ivanov-stylokit/vesper-design-system",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmytri-ivanov-stylokit/vesper-design-system.git"
+  },
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
